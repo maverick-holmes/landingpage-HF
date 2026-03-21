@@ -828,7 +828,7 @@
     <p class="hero-body">Eure Kochboxen sind durchdacht bis ins letzte Detail. Eure Werbegeschenke, euer Influencer-Merch, eure Goodies — verdienen dasselbe. Wir sind Happy Underdogs. Und wir machen das.</p>
     <div class="hero-cta-group">
       <a href="mailto:basti@happyunderdogs.de" class="btn-main">Gespräch starten ☕</a>
-      <a href="https://shop.happyunderdogs.de" class="btn-ghost">Unsere Welt entdecken →</a>
+      <a href="https://www.happyunderdogs.de" class="btn-ghost">Unsere Welt entdecken →</a>
     </div>
   </div>
   <div class="hero-right">
@@ -1016,14 +1016,14 @@
   <p>Kein Katalog. Kein Sales-Skript. Nur ein ehrliches Gespräch darüber, was möglich wäre — wenn HelloFresh-Merch sich genauso anfühlt wie HelloFresh-Essen.</p>
   <div class="cta-btns">
     <a href="mailto:basti@happyunderdogs.de" class="btn-white">Gespräch kochen ☕</a>
-    <a href="https://shop.happyunderdogs.de" class="btn-outline">Unsere Welt entdecken →</a>
+    <a href="https://www.happyunderdogs.de" class="btn-outline">Unsere Welt entdecken →</a>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <span>Diese Seite existiert nur für <strong>HelloFresh</strong>. Nicht für den Rest der Welt.</span>
-  <span><strong>Happy Underdogs</strong> · Berlin · shop.happyunderdogs.de</span>
+  <span><strong>Happy Underdogs</strong>  · https://www.happyunderdogs.de</span>
 </footer>
 
 <script>
